@@ -1,0 +1,111 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.download-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.btn-send {
+   background-color: #007bff; /* azul */
+  color: white;
+}
+
+.btn-download {
+  background-color: #28a745; /* verde */
+  color: white;
+}
+
+
+.download-card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  width: 350px;
+  box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.download-card h2 {
+  margin-bottom: 20px;
+  color: #0063b1;
+}
+
+.download-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.download-card label {
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.download-card input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.download-card input:focus {
+  outline: none;
+  border-color: #f5a52c;
+}
+
+.download-select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-size: 14px;
+  background-color: white;
+}
+
+.download-card button {
+  justify-items: center;
+  margin-top: 10px;
+  padding: 14px;
+  /* background-color: #1d71b9; */
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+
+.download-card button:hover {
+  color: black;
+}
+
+.download-card p {
+  font-size: 12px;
+  margin-top: 20px;
+  color: #666;
+}
+
+.download-card a {
+  color: #0063b1;
+  text-decoration: none;
+}
+
+
+.ByMario {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  font-size: 36px;
+  font-family: 'Courier New', Courier, monospace;
+  color: #666;
+  opacity: 0.7;
+}

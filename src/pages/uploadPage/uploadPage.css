@@ -1,0 +1,128 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.upload-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+/* @keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+} */
+
+
+
+.upload-card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  width: 350px;
+  box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.upload-card h2 {
+  margin-bottom: 20px;
+  color: #0063b1;
+}
+
+.upload-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.upload-card .form-label {
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.upload-card input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.upload-card input:focus {
+  outline: none;
+  border-color: #f5a52c;
+}
+
+.upload-select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-size: 14px;
+  background-color: white;
+}
+
+.upload-card button {
+  margin-top: 10px;
+  padding: 14px;
+  background-color: #1d71b9;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.upload-card button:hover {
+  color: black;
+}
+
+.upload-card p {
+  font-size: 12px;
+  margin-top: 20px;
+  color: #666;
+}
+
+.upload-card a {
+  color: #0063b1;
+  text-decoration: none;
+}
+
+.file-upload {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  margin-top: 10px;
+  color: #333;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.file-upload:hover {
+  border: 1px solid black;
+  /* azul más oscuro */
+}
+
+.ByMario {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  font-size: 36px;
+  font-family: 'Courier New', Courier, monospace;
+  color: #666;
+  opacity: 0.7;
+}
